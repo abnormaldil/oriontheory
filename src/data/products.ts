@@ -161,7 +161,7 @@ export const products: Product[] = [
       {
         question: 'Is it free?',
         answer:
-          'Yes. What Flag is free to play and contains ads. An optional one-time Premium purchase removes all ads and doubles your coin rewards.',
+          'Yes. What Flag is free to play and contains ads. An optional one-time Premium purchase removes all ads and doubles your coin rewards. From version 1.0.3 it also gives you 300 free coins every day.',
       },
       {
         question: 'When was What Flag released?',

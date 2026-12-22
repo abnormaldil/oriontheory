@@ -8,7 +8,7 @@ path: "/games/what-flag/terms"
 kind: "terms"
 product: "what-flag"
 effective: 2026-11-09
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 These Terms of Service apply to your use of **What Flag**, an educational geography game published by Orion Theory for Android (`com.whatflag.app`). By installing or using the game, you agree to these Terms. If you do not agree, do not use the game.
@@ -63,7 +63,7 @@ You may choose not to watch a rewarded ad. The premium purchase removes ads, as 
 
 Coins and stars are virtual gameplay items. In the current version:
 
-- coins are earned through gameplay, rewards, and eligible rewarded ads;
+- coins are earned through gameplay, rewards, eligible rewarded ads and, for Premium players, a daily claim;
 - stars measure level performance;
 - coins and stars are not cash, do not have a cash value, and cannot be redeemed for money;
 - they cannot be transferred to another player or exchanged outside the game;
@@ -73,7 +73,7 @@ Virtual items are provided for use within the game and are not property that can
 
 ## 7. Premium purchase
 
-What Flag offers an optional one-time, non-consumable premium purchase through Google Play. Premium removes ads and doubles certain coin rewards. You do not need it to play the game.
+What Flag offers an optional one-time, non-consumable premium purchase through Google Play. Premium removes ads and doubles certain coin rewards. From version 1.0.3, Premium players can also claim 300 in-game coins once a day without watching an ad. You do not need it to play the game.
 
 The price and terms shown by Google Play at the time of purchase apply. Prices can differ between countries and can change. Google Play processes payment and manages applicable purchase records and platform refund procedures.
 

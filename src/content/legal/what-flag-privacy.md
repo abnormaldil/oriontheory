@@ -8,7 +8,7 @@ path: "/games/what-flag/policy"
 kind: "privacy"
 product: "what-flag"
 effective: 2026-11-09
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 This Privacy Policy explains how **What Flag** (Android package `com.whatflag.app`), published by Orion Theory, handles information.
@@ -37,7 +37,7 @@ The game stores gameplay and settings locally. Depending on your progress and ch
 - game settings and selected explorer character;
 - reminder preferences and scheduled reminder information;
 - your daily gift streak, and whether you chose to postpone an update message;
-- locally maintained advertising counters and a premium-status flag;
+- locally maintained advertising counters, a premium-status flag and the date daily Premium coins were last claimed;
 - device time-zone information used to schedule local reminders.
 
 This information is stored in app-private Hive storage. The game does not require you to create an account, provide your name, email address, phone number, contacts, photos, or precise location.
@@ -70,7 +70,7 @@ Google privacy resources:
 
 ## 4. Google Play purchases
 
-What Flag offers an optional one-time, non-consumable premium purchase through Google Play. Premium removes ads and doubles certain coin rewards. The localized price and the benefits are shown in the app or Google Play at the time of purchase.
+What Flag offers an optional one-time, non-consumable premium purchase through Google Play. Premium removes ads and doubles certain coin rewards. From version 1.0.3, Premium players can also claim 300 in-game coins once a day without watching an ad. The localized price and the benefits are shown in the app or Google Play at the time of purchase.
 
 Google Play processes the transaction and keeps the purchase record under its own terms. What Flag asks Google Play whether the purchase has been made, so that it can be restored, and stores a local premium-status flag. It does not send payment details to an Orion Theory server.
 
