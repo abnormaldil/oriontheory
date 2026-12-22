@@ -13,7 +13,7 @@ export const site = {
   locale: 'en',
   tagline: 'Good games. Useful apps. A little more wonder.',
   description:
-    'Orion Theory is an independent publisher of mobile games and apps. Our first planned release is What Flag, a flag-guessing game.',
+    'Orion Theory is an independent publisher of mobile games and apps. Our first release is What Flag, a flag-guessing game on Google Play.',
   defaultOgImage: '/og/orion-theory.png',
   logo: '/brand/orion-theory-mark-512.png',
 } as const;

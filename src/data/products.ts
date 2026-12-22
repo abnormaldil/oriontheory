@@ -25,6 +25,8 @@ export type ProductKind = 'game' | 'app';
 export interface FaqItem {
   question: string;
   answer: string;
+  /** Use instead of `answer` when the answer contains a link. */
+  answerHtml?: string;
 }
 
 /** Colour world for a product. Values are CSS colours or tokens. */
@@ -89,6 +91,8 @@ interface ReleasedProduct extends ProductBase {
   icon?: ImageAsset;
   /** Only if officially announced. ISO date. */
   releaseDate?: string;
+  /** Extra rows for the facts strip, taken from the store listing. */
+  storeFacts?: { term: string; value: string }[];
 }
 
 export type Product = UnreleasedProduct | ReleasedProduct;
@@ -98,7 +102,14 @@ export const products: Product[] = [
     kind: 'game',
     slug: 'what-flag',
     name: 'What Flag',
-    status: 'in-development',
+    // Live since 26 November 2026 as "What Flag - World Flag Quiz" (checked on Google Play).
+    status: 'available',
+    playStoreUrl: 'https://play.google.com/store/apps/details?id=com.whatflag.app',
+    releaseDate: '2026-11-26',
+    storeFacts: [
+      { term: 'Price', value: 'Free, with ads and an optional purchase' },
+      { term: 'Requires', value: 'Android 7.0 and up' },
+    ],
     promise: 'How well do you know the flags of the world?',
     summary: 'Recognize flags, identify countries, and put your world knowledge to the test.',
     description:
@@ -108,7 +119,7 @@ export const products: Product[] = [
     features: [
       {
         title: 'A world of flags, one guess at a time.',
-        body: 'What Flag is being built around a simple idea: make learning and recognizing flags feel like play.',
+        body: 'What Flag is built around a simple idea: make learning and recognizing flags feel like play.',
       },
     ],
     platformLabel: 'Google Play',
@@ -136,20 +147,25 @@ export const products: Product[] = [
         alt: 'Level result: Netherlands collected, showing its capital and continent, coins earned and three stars.',
       },
     ],
-    galleryNote: 'Screenshots from the game in development. Screens may change before release.',
     faq: [
       {
         question: 'What is What Flag?',
         answer: 'What Flag is a mobile flag-guessing game from Orion Theory.',
       },
       {
-        question: 'When will What Flag be released?',
-        answer:
-          'The release date has not been announced. Check this page or the Orion Theory journal for updates.',
+        question: 'Where can I download it?',
+        answer: '',
+        answerHtml:
+          'What Flag is on <a href="https://play.google.com/store/apps/details?id=com.whatflag.app" rel="noopener">Google Play</a>, listed as “What Flag - World Flag Quiz”. It needs Android 7.0 or later.',
       },
       {
-        question: 'Where can I download it?',
-        answer: 'The Google Play link will be published here once the listing is live.',
+        question: 'Is it free?',
+        answer:
+          'Yes. What Flag is free to play and contains ads. An optional one-time Premium purchase removes all ads and doubles your coin rewards.',
+      },
+      {
+        question: 'When was What Flag released?',
+        answer: 'What Flag was released on Google Play on 26 November 2026.',
       },
       {
         question: 'Who makes What Flag?',
@@ -159,7 +175,7 @@ export const products: Product[] = [
     seo: {
       title: 'What Flag — Flag Quiz Game | Orion Theory',
       description:
-        'What Flag is an upcoming mobile flag quiz game from Orion Theory. Test your knowledge of country flags and discover the game’s release updates.',
+        'What Flag is a free flag quiz game for Android from Orion Theory. Name, paint and find all 195 countries. Download it now on Google Play.',
     },
     relatedTag: 'what-flag',
   },

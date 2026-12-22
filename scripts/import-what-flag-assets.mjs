@@ -36,7 +36,7 @@ for (const name of ['flag', 'globe', 'coin', 'star', 'trophy', 'map_pin', 'palet
   await save(img(`${name}_3d.png`), `prop-${name.replace('_', '-')}.png`, { width: 320 });
 }
 
-// Real in-game screenshots from the build in development.
+// Real in-game screenshots.
 const screens = {
   'home2.png': 'screen-levels.png',
   'name1.png': 'screen-name-the-country.png',

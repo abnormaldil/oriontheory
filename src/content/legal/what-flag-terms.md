@@ -3,12 +3,12 @@
 # Dates (YYYY-MM-DD): change `updated` whenever the text changes.
 title: "What Flag — Terms of Service"
 seoTitle: "What Flag Terms of Service | Orion Theory"
-description: "The terms for using What Flag, Orion Theory’s geography game: licence, acceptable use, ads and coins, the planned premium purchase and contact details."
+description: "The terms for using What Flag, Orion Theory’s geography game: licence, acceptable use, ads and coins, the premium purchase and contact details."
 path: "/games/what-flag/terms"
 kind: "terms"
 product: "what-flag"
 effective: 2026-11-09
-updated: 2026-11-09
+updated: 2026-12-22
 ---
 
 These Terms of Service apply to your use of **What Flag**, an educational geography game published by Orion Theory for Android (`com.whatflag.app`). By installing or using the game, you agree to these Terms. If you do not agree, do not use the game.
@@ -53,11 +53,11 @@ Third-party trademarks and materials remain the property of their respective own
 
 What Flag may display Google-served rewarded and interstitial advertisements.
 
-If you choose to complete an available rewarded ad, the game may award 50 coins, subject to the in-game rules and limits. The game currently limits rewarded videos to three per day. A reward is granted only when the ad provider reports that the reward has been earned.
+If you choose to complete an available rewarded ad, the game may award 50 coins or double that day's daily gift, subject to the in-game rules and limits. The game currently limits the 50-coin videos to three per day, and a daily gift can be doubled only once. A reward is granted only when the ad provider reports that the reward has been earned.
 
 Ad availability, content, and frequency may depend on connectivity, region, platform settings, and third-party service availability. Orion Theory does not guarantee that an ad will be available or that a particular ad will be shown.
 
-You may choose not to watch a rewarded ad. Premium benefits, if made available, may change the advertising experience as described in the game.
+You may choose not to watch a rewarded ad. The premium purchase removes ads, as described in section 7.
 
 ## 6. Virtual coins and stars
 
@@ -73,11 +73,9 @@ Virtual items are provided for use within the game and are not property that can
 
 ## 7. Premium purchase
 
-What Flag includes code for a planned one-time, non-consumable premium purchase. The planned product ID is `whatflag_premium_lifetime`; a ₹299 fallback price appears in the app, but the product had not been created in Google Play when these Terms were prepared.
+What Flag offers an optional one-time, non-consumable premium purchase through Google Play. Premium removes ads and doubles certain coin rewards. You do not need it to play the game.
 
-If the purchase becomes available, the actual price and terms shown by Google Play at the time of purchase will apply. Google Play processes payment and manages applicable purchase records and platform refund procedures.
-
-The planned benefits include removing ads and doubling certain coin rewards. Availability and benefits will be stated in the game or store listing. Do not rely on the fallback price as a confirmed final price.
+The price and terms shown by Google Play at the time of purchase apply. Prices can differ between countries and can change. Google Play processes payment and manages applicable purchase records and platform refund procedures.
 
 Purchases and refunds are subject to Google Play's terms and policies. For purchase support or refund options, use the Google Play account and purchase controls.
 
@@ -107,7 +105,7 @@ The game does not provide a player account or chat feature in the current versio
 
 ## 12. Third-party services
 
-The game may use Google Mobile Ads and Google Play Billing. Your use of Google Play and Google services is subject to the terms and policies of those providers. Orion Theory does not control their services, availability, or policies.
+The game uses Google Mobile Ads, Google Play Billing, Google Play in-app updates, and the Play Age Signals API. Your use of Google Play and Google services is subject to the terms and policies of those providers. Orion Theory does not control their services, availability, or policies.
 
 ## 13. Disclaimers and limitation of liability
 

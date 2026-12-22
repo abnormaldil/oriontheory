@@ -62,13 +62,6 @@ async function place(file, x, y, width) {
     .replace(/<svg\b[^>]*>/, `<svg x="${x}" y="${y}" width="${width}" height="${height}" viewBox="0 0 ${vw} ${vh}">`);
 }
 
-/** The logo's four-point star (same geometry as the mark), centred at cx, cy. */
-const star = (cx, cy, r, fill) => {
-  const a = r * 0.6;
-  const b = r * 0.4;
-  return `<path d="M${cx} ${cy - r}C${cx} ${cy - r + a} ${cx + b} ${cy} ${cx + r} ${cy}C${cx + b} ${cy} ${cx} ${cy + b} ${cx} ${cy + r}C${cx} ${cy + b} ${cx - b} ${cy} ${cx - r} ${cy}C${cx - b} ${cy} ${cx} ${cy - b} ${cx} ${cy - r}Z" fill="${fill}"/>`;
-};
-
 /** Stacked colour panels rising from the bottom edge (the site's hero motif). */
 const stack = (x, y, w, colors) =>
   colors
@@ -84,30 +77,6 @@ async function brandOg() {
   <rect width="1200" height="630" fill="${C.ink}"/>
   ${await place('lockup-horizontal/orion-theory-horizontal-white-transparent.svg', 210, 92, 780)}
   ${stack(140, 420, 920, [C.sun, C.cobalt, C.tomato])}
-</svg>`;
-}
-
-async function whatFlagOg() {
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
-  <rect width="1200" height="630" fill="${C.sun}"/>
-  ${await place('lockup-horizontal/orion-theory-horizontal-black-transparent.svg', 52, 44, 250)}
-  <text x="60" y="300" font-family="${BLACK}" font-style="italic" font-size="128" fill="${C.ink}" letter-spacing="-5">What</text>
-  <text x="60" y="420" font-family="${BLACK}" font-style="italic" font-size="128" fill="${C.ink}" letter-spacing="-5">Flag</text>
-  <text x="64" y="486" font-family="${SANS}" font-weight="700" font-size="30" fill="${C.ink}">How well do you know the flags of the world?</text>
-  <rect x="64" y="526" width="380" height="54" rx="12" fill="${C.ink}"/>
-  <circle cx="92" cy="553" r="9" fill="${C.tomato}"/>
-  <text x="112" y="562" font-family="${SANS}" font-weight="700" font-size="24" fill="${C.paper}">Coming soon to Google Play</text>
-  <g transform="translate(700 120) scale(1.18)">
-    <ellipse cx="200" cy="284" rx="150" ry="10" fill="rgba(11,11,15,0.14)"/>
-    ${star(330, 50, 20, C.ink)}
-    ${star(44, 209, 13, C.paper)}
-    <circle cx="352" cy="214" r="7" fill="${C.cobalt}"/>
-    <rect x="86" y="36" width="10" height="250" rx="3" fill="${C.ink}"/>
-    <circle cx="91" cy="32" r="11" fill="${C.ink}"/>
-    <path d="M96 48C150 30 200 72 252 56C284 46 304 40 332 50V176C304 166 284 172 252 182C200 198 150 156 96 174Z" fill="${C.tomato}" stroke="${C.ink}" stroke-width="4" stroke-linejoin="round"/>
-    <text x="212" y="152" text-anchor="middle" font-family="${BLACK}" font-size="120" fill="${C.paper}" stroke="${C.ink}" stroke-width="4" paint-order="stroke">?</text>
-  </g>
-  <text x="1136" y="600" text-anchor="end" font-family="${SANS}" font-size="16" fill="${C.ink}" opacity="0.7">Pre-release artwork</text>
 </svg>`;
 }
 
@@ -139,7 +108,7 @@ async function png(input, file, size) {
 }
 
 await png(await brandOg(), 'og/orion-theory.png');
-await png(await whatFlagOg(), 'og/what-flag.png');
+// og/what-flag.png is the Play Store feature graphic: see import-what-flag-assets.mjs.
 await png(await articleOg(['Meet Orion Theory:', 'Our First Game Is', 'What Flag'], 'Studio'), 'og/meet-orion-theory-what-flag.png');
 
 // Square logo on paper for structured data (Organization.logo).

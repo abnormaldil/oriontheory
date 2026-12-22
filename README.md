@@ -109,12 +109,12 @@ Add `src/content/journal/<slug>.md` with the frontmatter in `content.config.ts`.
 `recognizing-country-flags-beginners-guide.md` is an unpublished draft. Fact-check it before you
 publish it.
 
-### Release What Flag
-In `src/data/products.ts`, change the entry to `status: 'available'` and add the verified
-`playStoreUrl`. You can also add a real `icon`, real screenshots in `gallery`, and a `releaseDate` (only
-if officially announced). The Google Play buttons and `SoftwareApplication` structured data turn on
-automatically. Review `src/content/legal/what-flag-*.md` against the released build (ads,
-purchase, backup, audience) and update their `updated` date.
+### What Flag is live
+What Flag has been on Google Play since 26 November 2026. Its entry in `src/data/products.ts` is
+`status: 'available'` with the store link, which turns on the Google Play buttons, the facts strip
+and the `SoftwareApplication` structured data. When a new version changes ads, purchases, backup,
+audience or Google services, review `src/content/legal/what-flag-*.md` and move their `updated`
+date.
 
 ### Add a game or app
 Add an entry to `products` in `src/data/products.ts` with `kind: 'game'` or `kind: 'app'`, a
@@ -128,17 +128,14 @@ announced.
 
 - [x] **Contact email.** `oriontheoryconnect@gmail.com`, set in `src/data/site.ts` (`contact`). The
       legal pages carry their own contact block.
-- [ ] **Legal dates.** Each file in `src/content/legal/` has commented-out `effective:` and
-      `updated:` lines. Set them to the real publication date; until then no date is shown.
+- [x] **Legal dates.** Set in each file in `src/content/legal/`. Move `updated:` whenever the text
+      changes.
 - [ ] **Legal review.** The supplied drafts asked for the governing-law and liability sections (both
       terms documents) and the publisher's legal entity name to be confirmed with a lawyer. Those
       drafting notes are not shown on the site.
-- [ ] **What Flag policy accuracy.** The What Flag documents describe the audited build. Update them
+- [ ] **What Flag policy accuracy.** The What Flag documents describe version 1.0.2. Update them
       if ads, purchases, Android backup, notifications or the target audience change, and keep the
       Play Console Data safety form consistent with them.
-- [ ] **Launch article date.** `meet-orion-theory-what-flag.md` uses `publishedAt: 2026-11-07`.
-      Change it if the site goes live on a different day.
-- [ ] Confirm the final store title "What Flag" (content.md marks it as a working title).
 - [ ] Tagline/headline in use: "Good games. Useful apps. A little more wonder." Change it in
       `site.ts` and `src/pages/index.astro`.
 - [ ] The `/apps` page lists four areas of interest (productivity, organization, creativity,

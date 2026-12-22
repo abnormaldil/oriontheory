@@ -55,11 +55,13 @@ if (available) {
 const facts = [
   { term: 'Type', value: `${product.kind === 'game' ? 'Mobile game' : 'Mobile app'} · ${product.category}` },
   { term: available ? 'Platform' : 'Planned platform', value: product.platformLabel },
-  { term: 'Status', value: available ? 'Available' : 'In development' },
+  // Once released, the release date says it all.
+  ...(available ? [] : [{ term: 'Status', value: 'In development' }]),
   {
     term: 'Release date',
     value: available && product.releaseDate ? formatDate(new Date(product.releaseDate)) : 'Not yet announced',
   },
+  ...(available ? (product.storeFacts ?? []) : []),
   { term: 'Developer & publisher', value: site.name },
 ];
 
@@ -178,7 +180,7 @@ const ogImage = product.slug === 'what-flag' ? '/og/what-flag.png' : site.defaul
           available ? (
             <>
               <p class="lede">{product.name} is available now on {product.platformLabel}.</p>
-              <a class="btn" href={product.playStoreUrl} rel="noopener">
+              <a class="btn btn-sun" href={product.playStoreUrl} rel="noopener">
                 Get it on Google Play <span class="arrow" aria-hidden="true">↗</span>
               </a>
             </>

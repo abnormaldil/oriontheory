@@ -10,14 +10,14 @@ const released = games.filter(isAvailable).length;
 
 <BaseLayout
   title="Games by Orion Theory — Mobile Games"
-  description="Browse mobile games from Orion Theory, starting with What Flag, an upcoming flag quiz game. Find game details, release updates, support, and Google Play links."
+  description="Browse mobile games from Orion Theory, starting with What Flag, a flag quiz game that’s out now on Google Play. Find game details, support, and download links."
   path="/games"
 >
   <PageHero
     title="Games"
     size="t-6"
     band="tomato"
-    intro="Mobile games that are quick to start and fun to come back to. Our first game, What Flag, is currently in development."
+    intro="Mobile games that are quick to start and fun to come back to. Our first game, What Flag, is out now on Google Play."
   >
     <div slot="art" class="stars" aria-hidden="true">
       <span class="st st-1"><Star color="var(--ink)" /></span>
@@ -27,7 +27,7 @@ const released = games.filter(isAvailable).length;
   </PageHero>
 
   {
-    released === 0 && (
+    released === 0 ? (
       <section class="wrap first" aria-labelledby="first-title" data-reveal>
         <h2 id="first-title" class="display t-4">
           The first release is on its way.
@@ -35,6 +35,16 @@ const released = games.filter(isAvailable).length;
         <p class="lede muted">
           We’re putting the finishing touches on What Flag, a game about recognizing the flags of
           the world. More games will appear here as they’re released.
+        </p>
+      </section>
+    ) : (
+      <section class="wrap first" aria-labelledby="first-title" data-reveal>
+        <h2 id="first-title" class="display t-4">
+          Out now on Google Play.
+        </h2>
+        <p class="lede muted">
+          What Flag is our first release: name, paint and find all 195 countries. More games will
+          appear here as they’re released.
         </p>
       </section>
     )

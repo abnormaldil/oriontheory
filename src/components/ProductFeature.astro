@@ -41,19 +41,25 @@ const kindLabel = product.kind === 'game' ? 'Mobile game' : 'Mobile app';
       <p class="feature-meta">{kindLabel} · {product.category}</p>
 
       <p class="feature-release">
-        <span class="dot" aria-hidden="true"></span>
+        <span class:list={['dot', { 'is-live': available }]} aria-hidden="true"></span>
         {releaseLine(product)}
         {!available && <span class="release-note muted">The store link will appear here when the listing is public.</span>}
       </p>
 
       <div class="actions">
-        <a class="btn btn-sun" href={href}>
-          See {product.name} <span class="arrow" aria-hidden="true">→</span>
-        </a>
         {
-          available && (
-            <a class="btn btn-paper" href={product.playStoreUrl} rel="noopener">
-              Get it on Google Play <span class="arrow" aria-hidden="true">↗</span>
+          available ? (
+            <>
+              <a class="btn btn-sun" href={product.playStoreUrl} rel="noopener">
+                Get it on Google Play <span class="arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="arrow-link" href={href}>
+                See {product.name} <span class="arrow" aria-hidden="true">→</span>
+              </a>
+            </>
+          ) : (
+            <a class="btn btn-sun" href={href}>
+              See {product.name} <span class="arrow" aria-hidden="true">→</span>
             </a>
           )
         }
@@ -153,6 +159,9 @@ const kindLabel = product.kind === 'game' ? 'Mobile game' : 'Mobile app';
     border-radius: 50%;
     background: var(--p-accent);
     box-shadow: 0 0 0 3px rgb(255 255 255 / 0.14);
+  }
+  .dot.is-live {
+    background: var(--mint);
   }
   .feature .actions {
     margin-top: 0.5rem;

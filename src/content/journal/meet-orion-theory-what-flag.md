@@ -1,7 +1,8 @@
 ---
 title: 'Meet Orion Theory: Our First Game Is What Flag'
-description: 'Meet Orion Theory, an independent app and game publisher, and learn why our first planned release is a flag-guessing game called What Flag.'
+description: 'Meet Orion Theory, an independent app and game publisher, and learn why our first release is a flag-guessing game called What Flag.'
 publishedAt: 2026-11-07
+updatedAt: 2026-12-22
 category: Studio
 tags: ['what-flag', 'studio']
 cta:
@@ -9,6 +10,8 @@ cta:
   href: '/games/what-flag'
 ogImage: '/og/meet-orion-theory-what-flag.png'
 ---
+
+**Update, 22 December 2026:** What Flag is out. It was released on 26 November 2026 and you can [get it on Google Play](https://play.google.com/store/apps/details?id=com.whatflag.app). Read more in [What Flag is out now on Google Play](/journal/what-flag-out-now-on-google-play).
 
 Orion Theory is an independent app and game publisher with a simple goal: make mobile experiences that are clear, thoughtful, and enjoyable to return to.
 

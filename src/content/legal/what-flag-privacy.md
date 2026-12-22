@@ -8,12 +8,12 @@ path: "/games/what-flag/policy"
 kind: "privacy"
 product: "what-flag"
 effective: 2026-11-09
-updated: 2026-11-21
+updated: 2026-12-22
 ---
 
 This Privacy Policy explains how **What Flag** (Android package `com.whatflag.app`), published by Orion Theory, handles information.
 
-What Flag is an offline-first geography game. The app's own code does not operate user accounts or a backend. Gameplay progress is stored on the device. The game uses Google Mobile Ads for rewarded and interstitial ads and Google Play Billing for its planned one-time premium purchase. Those third-party services have their own privacy practices.
+What Flag is an offline-first geography game. The app's own code does not operate user accounts or a backend. Gameplay progress is stored on the device. The game uses Google Mobile Ads for rewarded and interstitial ads and Google Play Billing for its one-time premium purchase. Those third-party services have their own privacy practices.
 
 ## 1. Who publishes What Flag?
 
@@ -36,6 +36,7 @@ The game stores gameplay and settings locally. Depending on your progress and ch
 - level progress, scores, stars, coins, achievements, and collection progress;
 - game settings and selected explorer character;
 - reminder preferences and scheduled reminder information;
+- your daily gift streak, and whether you chose to postpone an update message;
 - locally maintained advertising counters and a premium-status flag;
 - device time-zone information used to schedule local reminders.
 
@@ -51,12 +52,12 @@ The app does not send gameplay data to an Orion Theory server. What Flag has no 
 
 What Flag uses the Google Mobile Ads SDK to show:
 
-- **Rewarded ads:** a player may choose to watch an available ad to earn 50 in-game coins. The reward is granted only after the ad reports that the reward has been earned. The game limits rewarded ads locally to three per day.
+- **Rewarded ads:** a player may choose to watch an available ad to earn 50 in-game coins, or to double that day's daily gift. The reward is granted only after the ad reports that the reward has been earned. The game limits the 50-coin ads locally to three per day, and a daily gift can be doubled only once.
 - **Interstitial ads:** full-screen ads may appear at certain level-result points, subject to the game's frequency rules.
 
 The current version does not implement banner ads. Ad availability and format may change.
 
-Google's advertising services may process information such as IP address (which may be used to infer approximate location), ad interactions, diagnostics, and device or app identifiers (including the app set ID), as described in Google's own documentation and policies. This information may be processed by Google and its service providers for advertising delivery, measurement, fraud prevention, and related purposes.
+Google's advertising services may process information such as IP address (which may be used to infer approximate location), interactions with the app and its ads (such as app launches, taps, and video views), diagnostics (such as crash logs and app performance), and device or app identifiers (including the app set ID), as described in Google's own documentation and policies. This information may be processed by Google and its service providers for advertising delivery, measurement, analytics, fraud prevention, and related purposes.
 
 The current configuration applies child-directed and under-age-of-consent treatment to ad requests and sets a G content rating. The advertising ID permission is removed from the release manifest. These settings do not mean that the Google advertising SDK processes no information.
 
@@ -69,9 +70,9 @@ Google privacy resources:
 
 ## 4. Google Play purchases
 
-The game contains code for a planned one-time, non-consumable premium purchase with product ID `whatflag_premium_lifetime`. The project shows a fallback price of ₹299, but the product had not been created in Google Play when this notice was prepared. Therefore, this notice does not represent that the purchase is currently available or that ₹299 is its final price.
+What Flag offers an optional one-time, non-consumable premium purchase through Google Play. Premium removes ads and doubles certain coin rewards. The localized price and the benefits are shown in the app or Google Play at the time of purchase.
 
-If and when the purchase is offered, Google Play processes the transaction under its own terms. What Flag stores a local premium-status flag and does not send payment details to an Orion Theory server. The planned premium benefits include removing ads and doubling certain coin rewards. Product availability, localized price, and benefits will be shown in the app or Google Play at the time of purchase.
+Google Play processes the transaction and keeps the purchase record under its own terms. What Flag asks Google Play whether the purchase has been made, so that it can be restored, and stores a local premium-status flag. It does not send payment details to an Orion Theory server.
 
 See [Google Play's terms](https://play.google.com/about/play-terms/) and [Google's Privacy Policy](https://policies.google.com/privacy).
 
@@ -126,7 +127,9 @@ No method of storage or transmission is completely secure.
 
 Google may process information in locations outside your country under its own policies and safeguards. Orion Theory does not operate the Google advertising or Google Play payment infrastructure.
 
-The third-party services used in the current version include Google Mobile Ads, Google Play Billing, and Android's Auto Backup functionality.
+The third-party services used in the current version include Google Mobile Ads, Google Play Billing, Google Play in-app updates, the Play Age Signals API, and Android's Auto Backup functionality.
+
+When a newer version of What Flag is available, the game may show an update message and open Google Play's own update screen. To check for updates, Google Play's in-app updates library uses device metadata, the app version, and the list of installed app modules. Google states that this data is encrypted, is not transferred to third parties, and is deleted after a fixed retention period. Orion Theory does not receive it. The Play Age Signals API is described in section 8.
 
 Orion Theory does not sell personal or sensitive user data.
 
