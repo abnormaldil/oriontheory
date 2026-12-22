@@ -9,6 +9,7 @@ import Breadcrumbs from './Breadcrumbs.astro';
 import ProductArt from './ProductArt.astro';
 import Faq from './Faq.astro';
 import PostList from './PostList.astro';
+import PlayStoreButton from './PlayStoreButton.astro';
 import { isAvailable, productPath, releaseLine, type Product } from '~/data/products';
 import { site } from '~/data/site';
 import { getPostsTagged } from '~/lib/journal';
@@ -93,9 +94,7 @@ const ogImage = product.slug === 'what-flag' ? '/og/what-flag.png' : site.defaul
             <div class="actions">
               {
                 available ? (
-                  <a class="btn" href={product.playStoreUrl} rel="noopener">
-                    Get it on Google Play <span class="arrow" aria-hidden="true">↗</span>
-                  </a>
+                  <PlayStoreButton href={product.playStoreUrl} name={product.name} />
                 ) : (
                   <a class="btn" href="/journal">
                     Release updates <span class="arrow" aria-hidden="true">→</span>
@@ -180,9 +179,7 @@ const ogImage = product.slug === 'what-flag' ? '/og/what-flag.png' : site.defaul
           available ? (
             <>
               <p class="lede">{product.name} is available now on {product.platformLabel}.</p>
-              <a class="btn btn-sun" href={product.playStoreUrl} rel="noopener">
-                Get it on Google Play <span class="arrow" aria-hidden="true">↗</span>
-              </a>
+              <PlayStoreButton href={product.playStoreUrl} name={product.name} />
             </>
           ) : (
             <>
