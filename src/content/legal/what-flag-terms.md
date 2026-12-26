@@ -8,7 +8,7 @@ path: "/games/what-flag/terms"
 kind: "terms"
 product: "what-flag"
 effective: 2026-11-09
-updated: 2026-12-23
+updated: 2026-12-26
 ---
 
 These Terms of Service apply to your use of **What Flag**, an educational geography game published by Orion Theory for Android (`com.whatflag.app`). By installing or using the game, you agree to these Terms. If you do not agree, do not use the game.
@@ -51,7 +51,7 @@ Third-party trademarks and materials remain the property of their respective own
 
 ## 5. Ads and rewarded coins
 
-What Flag may display Google-served rewarded and interstitial advertisements.
+What Flag may display rewarded and interstitial advertisements served by Google and, in versions after 1.0.3, by Unity.
 
 If you choose to complete an available rewarded ad, the game may award 50 coins or double that day's daily gift, subject to the in-game rules and limits. The game currently limits the 50-coin videos to three per day, and a daily gift can be doubled only once. A reward is granted only when the ad provider reports that the reward has been earned.
 
@@ -105,7 +105,7 @@ The game does not provide a player account or chat feature in the current versio
 
 ## 12. Third-party services
 
-The game uses Google Mobile Ads, Google Play Billing, Google Play in-app updates, and the Play Age Signals API. Your use of Google Play and Google services is subject to the terms and policies of those providers. Orion Theory does not control their services, availability, or policies.
+The game uses Google Mobile Ads, Unity Ads and Unity LevelPlay (versions after 1.0.3), Google Play Billing, Google Play in-app updates, and the Play Age Signals API. Your use of Google Play, Google and Unity services is subject to the terms and policies of those providers. Orion Theory does not control their services, availability, or policies.
 
 ## 13. Disclaimers and limitation of liability
 

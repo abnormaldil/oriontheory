@@ -3,17 +3,17 @@
 # Dates (YYYY-MM-DD): change `updated` whenever the text changes.
 title: "What Flag — Privacy Policy"
 seoTitle: "What Flag Privacy Policy | Orion Theory"
-description: "How What Flag handles information: local game data, Google Mobile Ads, Google Play purchases, local reminders, Android backup and your choices."
+description: "How What Flag handles information: local game data, Google and Unity ads, Google Play purchases, local reminders, Android backup and your choices."
 path: "/games/what-flag/policy"
 kind: "privacy"
 product: "what-flag"
 effective: 2026-11-09
-updated: 2026-12-23
+updated: 2026-12-26
 ---
 
 This Privacy Policy explains how **What Flag** (Android package `com.whatflag.app`), published by Orion Theory, handles information.
 
-What Flag is an offline-first geography game. The app's own code does not operate user accounts or a backend. Gameplay progress is stored on the device. The game uses Google Mobile Ads for rewarded and interstitial ads and Google Play Billing for its one-time premium purchase. Those third-party services have their own privacy practices.
+What Flag is an offline-first geography game. The app's own code does not operate user accounts or a backend. Gameplay progress is stored on the device. The game uses Google Mobile Ads and, in versions after 1.0.3, Unity Ads (through Unity LevelPlay) for rewarded and interstitial ads, and Google Play Billing for its one-time premium purchase. Those third-party services have their own privacy practices.
 
 ## 1. Who publishes What Flag?
 
@@ -48,14 +48,16 @@ The app does not encrypt its Hive data itself. Android's device-level protection
 
 The app does not send gameplay data to an Orion Theory server. What Flag has no app backend, account system, analytics service, or crash-reporting service operated by Orion Theory.
 
-## 3. Google advertising
+## 3. Advertising
 
-What Flag uses the Google Mobile Ads SDK to show:
+What Flag uses the Google Mobile Ads SDK to show the ads below. Versions after 1.0.3 also use Unity Ads, through Unity's LevelPlay service, and may ask either company for an ad:
 
 - **Rewarded ads:** a player may choose to watch an available ad to earn 50 in-game coins, or to double that day's daily gift. The reward is granted only after the ad reports that the reward has been earned. The game limits the 50-coin ads locally to three per day, and a daily gift can be doubled only once.
 - **Interstitial ads:** full-screen ads may appear at certain level-result points, subject to the game's frequency rules.
 
 The current version does not implement banner ads. Ad availability and format may change.
+
+### Google Mobile Ads
 
 Google's advertising services may process information such as IP address (which may be used to infer approximate location), interactions with the app and its ads (such as app launches, taps, and video views), diagnostics (such as crash logs and app performance), and device or app identifiers (including the app set ID), as described in Google's own documentation and policies. This information may be processed by Google and its service providers for advertising delivery, measurement, analytics, fraud prevention, and related purposes.
 
@@ -67,6 +69,14 @@ Google privacy resources:
 
 - [Google Privacy Policy](https://policies.google.com/privacy)
 - [How Google uses information from apps and sites that use its services](https://policies.google.com/technologies/partner-sites)
+
+### Unity Ads and Unity LevelPlay (versions after 1.0.3)
+
+Unity's advertising services may process information such as IP address (which may be used to infer approximate location), user, device or app identifiers (not the advertising ID), interactions with ads and app usage times, and diagnostics. Unity also lists purchase history among the data its Unity Ads SDK can collect; What Flag's own code does not send purchase information to Unity. This information may be processed by Unity and its service providers for advertising delivery, measurement, analytics, app functionality, fraud prevention, security, and related purposes. Unity states that the data its SDKs collect is encrypted in transit.
+
+What Flag tells Unity that the app is directed to children, asks for no personalized ads, and does not include the advertising ID permission. Unity Ads is the only ad network used through LevelPlay. These settings do not mean that Unity's SDKs process no information.
+
+- [Unity Privacy Policy](https://unity.com/legal/privacy-policy)
 
 ## 4. Google Play purchases
 
@@ -105,13 +115,13 @@ You can also:
 - choose not to watch rewarded ads;
 - use Android and Google Play controls to manage purchases and relevant account settings.
 
-Google may retain information collected through its advertising or platform services under its own policies. Contact Google for requests concerning information held by Google.
+Google and Unity may retain information collected through their advertising or platform services under their own policies. Contact Google or Unity for requests concerning information they hold.
 
 ## 8. Children's privacy and audience
 
 What Flag is an educational geography game designed for a general audience that includes children as well as adults. Because its Google Play target audience includes children, What Flag is subject to Google Play's Families policy.
 
-The app does not ask players to submit personal information to Orion Theory. Ad requests are configured for child-directed treatment and the advertising ID permission is removed, as described in section 3. However, Google advertising services may process information as described above.
+The app does not ask players to submit personal information to Orion Theory. Ad requests are configured for child-directed treatment and the advertising ID permission is removed, as described in section 3. The same child-directed ad settings apply to every player, whatever their age. However, Google and Unity advertising services may process information as described above.
 
 Where the law requires it, Google Play tells the app the player's age range. The app uses it only on the device to keep the game age-appropriate and never stores or shares it.
 
@@ -125,9 +135,9 @@ No method of storage or transmission is completely secure.
 
 ## 10. International processing and third parties
 
-Google may process information in locations outside your country under its own policies and safeguards. Orion Theory does not operate the Google advertising or Google Play payment infrastructure.
+Google and Unity may process information in locations outside your country under their own policies and safeguards. Orion Theory does not operate the Google or Unity advertising infrastructure or the Google Play payment infrastructure.
 
-The third-party services used in the current version include Google Mobile Ads, Google Play Billing, Google Play in-app updates, the Play Age Signals API, and Android's Auto Backup functionality.
+The third-party services used in the current version include Google Mobile Ads, Unity Ads and Unity LevelPlay (versions after 1.0.3), Google Play Billing, Google Play in-app updates, the Play Age Signals API, and Android's Auto Backup functionality.
 
 When a newer version of What Flag is available, the game may show an update message and open Google Play's own update screen. To check for updates, Google Play's in-app updates library uses device metadata, the app version, and the list of installed app modules. Google states that this data is encrypted, is not transferred to third parties, and is deleted after a fixed retention period. Orion Theory does not receive it. The Play Age Signals API is described in section 8.
 
